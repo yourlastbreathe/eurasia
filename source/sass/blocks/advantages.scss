@@ -1,0 +1,107 @@
+.advantages {
+  background-color: #fff;
+  border-radius: 24px;
+  padding: 56px;
+  color: rgba(0, 0, 64, 0.6);
+  padding-right: 152px;
+  grid-area: advantages;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  &__wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+    "advantages quote"
+    "advantages contact";
+    gap: 24px;
+  }
+
+  &__description {
+    color: #E13258;
+    margin: 0;
+    padding: 0;
+    text-align: start;
+    font-size: 24px;
+    font-weight: 600;
+  }
+
+  &__title {
+    color: #000040;
+    text-align: start;
+    padding: 0;
+    margin: 0;
+    margin-bottom: 24px;
+    font-size: 36px;
+  }
+
+  &__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 126px;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+  }
+
+  &__text {
+    margin: 0;
+    text-align: start;
+    line-height: 145%;
+  }
+}
+
+@media (max-width: 1200px) {
+  .advantages {
+    padding: 40px;
+
+    &__description {
+      font-size: 20px;
+    }
+
+    &__list {
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    &__wrapper {
+      display: flex;
+      flex-direction: column;
+    }
+
+    &__title {
+      font-size: 32px;
+    }
+
+    &__text {
+      font-size: 16px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .advantages {
+    padding: 24px;
+
+    &__description {
+      font-size: 16px;
+      line-height: 145%;
+    }
+
+    &__title {
+      font-size: 24px;
+    }
+
+    &__text {
+      font-size: 14px;
+    }
+  }
+}

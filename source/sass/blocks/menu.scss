@@ -1,0 +1,46 @@
+.burger {
+  display: none;
+}
+
+@media (max-width: 1200px) {
+  .burger {
+  display: block;
+  width: 30px;
+  height: 20px;
+  position: relative;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+}
+
+.burger span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+/* Позиции линий */
+.burger span:nth-child(1) { top: 0; }
+.burger span:nth-child(2) { top: 9px; }
+.burger span:nth-child(3) { bottom: 0; }
+
+/* ===== Анимация в крестик ===== */
+.burger.active span:nth-child(1) {
+  transform: rotate(45deg);
+  top: 9px;
+}
+
+.burger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.active span:nth-child(3) {
+  transform: rotate(-45deg);
+  bottom: 9px;
+}
+}

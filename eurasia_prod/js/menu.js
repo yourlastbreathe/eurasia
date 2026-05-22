@@ -1,0 +1,1 @@
+const burger=document.querySelector(".header__burger"),menu=document.querySelector(".menu");burger.addEventListener("click",(function(){menu.classList.toggle("menu--open")})),burger.addEventListener("click",(function(){burger.classList.toggle("header__close")}));

@@ -1,0 +1,1 @@
+document.addEventListener("click",(function(t){const e=t.target.closest(".program__titles_title");if(!e)return;const r=e.dataset.program,o=e.closest(".program__content");if(!o)return;const s=o.querySelector(`.program__titles_description[data-program="${r}"]`);s&&s.classList.toggle("active")}));

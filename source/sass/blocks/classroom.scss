@@ -1,0 +1,103 @@
+.classroom {
+  background-color: #ffffff;
+  padding: 56px;
+  border-radius: 24px;
+  text-align: start;
+  margin: 56px 0;
+
+  &__slider {
+    position: relative;
+    margin: 0 auto;
+  }
+
+  &__wrapper {
+    overflow: hidden;
+    border-radius: 12px;
+  }
+
+  &__track {
+    display: flex;
+    transition: transform .45s ease;
+  }
+
+  &__slide {
+    min-width: 100%;
+  }
+
+  &__img {
+    display: block;
+    border-radius: 24px;
+    max-width: 100%;
+    height: auto;
+  }
+
+  &__title {
+    font-size: 40px;
+    color: #000040;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 24px;
+  }
+
+  &__btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+    border: none;
+
+    background: rgba(0,0,0,0.6);
+    color: white;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.25s;
+
+    &:hover {
+      background: rgba(0,0,0,0.85);
+    }
+
+    &:disabled {
+      opacity: .35;
+      cursor: default;
+    }
+  }
+
+  &__btn--prev {
+    left: 15px;
+  }
+
+  &__btn--next {
+    right: 15px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .classroom {
+    padding: 40px;
+
+    &__title {
+      font-size: 32px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .classroom {
+    padding: 24px 16px;
+    margin: 48px 0;
+
+    &__title {
+      font-size: 24px;
+    }
+  }
+}

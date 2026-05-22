@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: "Steppe";
+}
+
+.page__body {
+  background-color: #F6F2ED;
+  margin: 0;
+  color: #FFFFFF;
+  text-align: start;
+  font-family: "Steppe";
+  line-height: 45px;
+  font-size: 20px;
+  padding: 24px 0;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1400px;
+}
+
+.title {
+  margin: 0;
+  margin-top: 56px;
+  margin-bottom: 24px;
+  color: #000040;
+  font-size: 40px;
+}
+
+.link {
+  display: block;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 20px;
+  line-height: 145%;
+}
+
+.no-scroll {
+  overflow: hidden;
+  padding-right: 17px;
+}
+
+@media (max-width: 1200px) {
+  .container {
+    max-width: 794px;
+  }
+
+  .title {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .link {
+    font-size: 16px;
+  }
+
+  .nav-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;   /* overlay не блокирует скролл и контент */
+  transition: opacity 0.3s ease;
+  z-index: 100;
+}
+
+.nav-overlay.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 100%;
+  }
+
+  .page__body {
+    padding: 24px 6px;
+  }
+
+  .link {
+    font-size: 14px;
+  }
+
+  .title {
+    font-size: 24px;
+    margin-top: 48px;
+  }
+
+  .check {
+    width: 34px;
+    height: 33px;
+  }
+}

@@ -1,0 +1,117 @@
+.contact {
+  grid-area: contact;
+
+  &__flex {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__container {
+    background: #fff;
+    border-radius: 24px;
+    padding: 56px;
+  }
+
+  &__title {
+    margin: 0;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.15;
+    color: #0b0b3b;
+    text-align: start;
+  }
+
+  &__form {
+    display: block;
+
+    &-title {
+      color: #0b0b3b;
+      text-align: start;
+      font-weight: 600;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 12px;
+  }
+
+  &__input {
+    width: 100%;
+    height: 64px;
+    padding: 0 24px;
+    font-size: 18px;
+    border-radius: 16px;
+    border: 2px solid #d7d9e8;
+    background: #ffffff;
+    color: #0b0b3b;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s ease;
+
+    &::placeholder {
+      color: #8b8fa8;
+    }
+
+    &:focus {
+      border-color: #e53958;
+    }
+  }
+
+  &__button {
+    width: 100%;
+    height: 64px;
+    border-radius: 16px;
+    border: none;
+    background: #e53958;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+
+    &:hover {
+      background: #d92f4e;
+    }
+
+    &:active {
+      transform: translateY(1px);
+    }
+  }
+
+  &__policy {
+    max-width: 720px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #6b6f8a;
+    text-align: start;
+  }
+
+  &__link {
+    color: #e53958;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .contact__container {
+    padding: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact__container {
+    padding: 24px;
+  }
+
+  .contact__title {
+    font-size: 24px;
+  }
+}

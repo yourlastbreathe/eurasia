@@ -1,0 +1,112 @@
+.header {
+  background-color: #000040;
+  color: #ffffff;
+  padding: 55px 80px;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 24px 24px 0 0;
+  font-size: 16px;
+
+  &__item {
+    color: #ffffff;
+
+    &_link {
+      color: #ffffff;
+      text-decoration: none;
+
+      &:hover {
+        color: #E13258;
+      }
+    }
+  }
+
+
+  &__burger {
+    padding: 0;
+    width: 40px;
+    height: 24px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    background-image: url(../../img/icons/burger.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+  &__button {
+    background-color: transparent;
+    color: #E13258;
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font-size: 16px;
+  }
+
+  &__close {
+    padding: 0;
+    width: 40px;
+    height: 24px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    background-image: url(../../img/icons/close.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+
+
+  &__list {
+    display: flex;
+    list-style: none;
+    gap: 48px;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@media (max-width: 1200px) {
+  .header {
+    padding: 46px 40px;
+
+    &__button {
+      display: none;
+    }
+
+    &__item_link {
+      padding-left: 20px;
+      border-bottom: #ffffff solid 1px;
+    }
+
+    &__list {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 100%;
+
+      background: #000040;
+
+      display: flex;
+      flex-direction: column;
+      padding-top: 80px;
+      gap: 20px;
+
+      transition: right 0.3s ease;
+      z-index: 1000;
+
+      &.active {
+        right: 0;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 30px 16px;
+  }
+}
